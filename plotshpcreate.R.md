@@ -8,6 +8,21 @@ If every observation of the infile has a unique barcode do not use nrowplot of m
     1 CS17 G2FE    1 CS17-G2FE-001    16.2.19716.04067.0000000 NILASQ4G31I11S3/LH123HT     1   1     4 255
     2 CS17 G2FE    1 CS17-G2FE-001    16.2.19716.04067.0000000 NILASQ4G31I11S3/LH123HT    NA   1     4 256
 
+## _**ALL EXAMPLES ASSUME DEFAULT FOR ALL ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
+
+## Single Row Plots
+If the trial consists of single row plots a polygon will be created for each observation even if the barcodes are not unique.
+
+nrowplots=1 #DEFAULT
+
+    plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
+                  B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
+                  infile=SampleInfile,
+                  outfile="Ind_Multirow_plots")
+
+![Multi-row-ind](https://i.imgur.com/0oepDS7.jpg)
+
+
 ## Retaining Adjacent Rows in a Plot as Single Polygons
 
 If you have multi-row plots plotshpcreate can create individual .shp files for each row in a plot but subsetting barcodes. 
