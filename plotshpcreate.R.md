@@ -67,6 +67,8 @@ Barcodes must be identical across adjacent rows in a plot if trial consists of m
                     Note: If alleys are 4 feet rangebuf should be set to 2 feet to remove 2 ft from both ends of 
                           the polygon.  
 
+![Plot dimensions explained](https://i.imgur.com/NtVw7rH.jpg)
+
 
 # Executing plotshpcreate 
 ### _**ALL EXAMPLES ASSUME DEFAULT FOR ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
