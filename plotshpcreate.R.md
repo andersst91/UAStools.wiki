@@ -155,10 +155,12 @@ Adjacent rows identified as the same Infile$Barcode within the infile will be co
     # Set working directory example
     setwd("C:\\Temp")
 
-### plotshpcreate outputs five file
+
 ## 1. The plot shapefile (.shp)  
 ## 2. The buffer shapefile(_buff.shp)
-## 3. A PDF visualization of the non-oriented shapefile schmatic (_Square_plots.pdf)
-## 4. A PDF visualization of the oriented shapefile schmatic (_Rotated_plots.pdf)
+## 3. A PDF visualization of the non-oriented shapefile schmatic (_Square_plots.pdf)  
+![Suare-plots](https://i.imgur.com/66qhhr0.jpg)
+## 4. A PDF visualization of the oriented shapefile schmatic (_Rotated_plots.pdf)  
+![rotated plots](https://i.imgur.com/7divHTE.jpg)
 
 
