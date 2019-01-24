@@ -1,27 +1,37 @@
 # Important Infile Format
-Barcodes must be identical across adjacent rows in a plot if trial consists of multirow plots.  
-Adjacent rows within a plot can be combined in several ways (see example below).  
-If every observation of the infile has a unique barcode do not use nrowplot of multirowind arguments.
+Barcodes must be unique across all observations if nrowplot=1. 
+* If every observation of the infile has a unique barcode use: nrowplot==1.  
+
+Barcodes must be identical across adjacent rows in a plot if trial consists of multi-row plots (see table below).  
+  
 
     > head(SampleInfile)  
        Loc Test Plot       Barcode                       Stock                Pedigree Entry Rep Range Row
     1 CS17 G2FE    1 CS17-G2FE-001    16.2.19716.04067.0000000 NILASQ4G31I11S3/LH123HT     1   1     4 255
     2 CS17 G2FE    1 CS17-G2FE-001    16.2.19716.04067.0000000 NILASQ4G31I11S3/LH123HT    NA   1     4 256
 
+
 ## _**ALL EXAMPLES ASSUME DEFAULT FOR ALL ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
 
 ## Ex.1) Single Row Plots
-If the trial consists of single row plots a polygon will be created for each observation but each barcode must be unique.
-For this example, the plot number in the barcode was replaced with Range_Row
+If the trial consists of single row plots a polygon will be created for each observation,if each barcode is unique per observation.  
 
-nrowplots=1 #DEFAULT
- 
+If nrowplots=1 results in an error below, the infile$Barcode are not unique across observations.
+
+    Error in validObject(res) :   
+      invalid class “SpatialPolygons” object: non-unique Polygons ID slot values
+
+    
+**Executable:**  
+
+    #For this example, the plot number in the barcode was replaced with Range_Row
     SampleInfile$Barcode<-paste(SampleInfile$Loc,"-",SampleInfile$Test,"-",SampleInfile$Range,"_",SampleInfile$Row,sep="")
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
                   infile=SampleInfile,
-                  outfile="Ind_plots")
+                  outfile="Ind_plots",
+                  nrowplot=1)
 
 ![ind_plots](https://i.imgur.com/vxtRVHV.jpg)
 
