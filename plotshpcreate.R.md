@@ -87,6 +87,9 @@ If nrowplots=1 results in an error below, the infile$Barcode are not unique acro
     #For this example, the plot number in the barcode was replaced with Range_Row
     SampleInfile$Barcode<-paste(SampleInfile$Loc,"-",SampleInfile$Test,"-",SampleInfile$Range,"_",SampleInfile$Row,sep="")
 
+    ### Set working directory to where you want the files to be saved
+    setwd("C://Temp")
+
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
                   infile=SampleInfile,
@@ -105,6 +108,9 @@ nrowplot= # of adjacent rows in each plot (must be >1)
 multirowind=T   
 
 **Executable:**  
+
+    ### Set working directory to where you want the files to be saved
+    setwd("C://Temp")
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
@@ -125,6 +131,9 @@ multirowind=F
 Adjacent rows identified as the same Infile$Barcode within the infile will be combined to create a single polygon for each plot.
 
 **Executable:**  
+
+    ### Set working directory to where you want the files to be saved
+    setwd("C://Temp")
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
