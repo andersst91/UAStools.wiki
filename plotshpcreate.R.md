@@ -94,7 +94,8 @@ If nrowplots=1 results in an error below, the infile$Barcode are not unique acro
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
                   infile=SampleInfile,
                   outfile="Ind_plots",
-                  nrowplot=1)
+                  nrowplot=1,
+                  field="CS17-G2FE")
 
 ![ind_plots](https://i.imgur.com/vxtRVHV.jpg)
 
@@ -117,7 +118,8 @@ multirowind=T
                   infile=SampleInfile,
                   outfile="Ind_Multirow_plots",
                   nrowplot=2,
-                  multirowind=T)
+                  multirowind=T,
+                  field="CS17-G2FE")
 
 ![Multi-row-ind](https://i.imgur.com/0oepDS7.jpg)
 
@@ -140,6 +142,7 @@ Adjacent rows identified as the same Infile$Barcode within the infile will be co
                   infile=SampleInfile,
                   outfile="Ind_Multirow_plots",
                   nrowplot=2,
-                  multirowind=F)
+                  multirowind=F,
+                  field="CS17-G2FE")
 
 ![Combine plot example](https://i.imgur.com/mOrezNn.jpg)
