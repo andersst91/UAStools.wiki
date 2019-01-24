@@ -1,4 +1,4 @@
-# For Details on plotshpcreate.R Arguments See:
+# For Argument Details See:
 
     library("UAStools")
     ?plotshpcreate
