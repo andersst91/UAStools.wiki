@@ -51,9 +51,15 @@ Barcodes must be identical across adjacent rows in a plot if trial consists of m
 !["A" point example](https://i.imgur.com/2gW7ZVS.jpg)
 
 ### **Figure 2.** Example of AB line.
-![AB line example](https://i.imgur.com/ARvm1uf.jpg)
+![AB line example](https://i.imgur.com/ARvm1uf.jpg)  
 
-## _**ALL EXAMPLES ASSUME DEFAULT FOR ALL ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
+# Polygon Dimensions: 
+**rowspc**	        _Row (i.e. column) spacing of a single row. Default 2.5 feet in reference to 30 inch row spacing._  
+**rowbuf**	        _Distance removed from both sides of rowspc to create a buffer zone between plots boundaries. Default is 0.1 feet._  
+**rangespc**	_Range (i.e. row) spacing of a single row. This dimesnsion referes to the total plot length including half alley distance on either side of the plot. Default 25 feet._  
+**rangebuf**	_Distance removed from both sides of rangespc to create a buffer zone between plots boundaries. Default is 2 feet in reference to four foot allies._  
+Note: If alleys are 4 feet rangebuf should be set to 2 feet to remove 2 ft from both ends of the polygon.  
+
 
 # Executing plotshpcreate 
 ### _**ALL EXAMPLES ASSUME DEFAULT FOR ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
