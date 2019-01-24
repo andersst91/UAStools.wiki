@@ -105,7 +105,7 @@ If nrowplots=1 results in an error below, the infile$Barcode are not unique acro
 If you have multi-row plots plotshpcreate can create individual .shp files for each row in a plot but subsetting barcodes. 
 Barcode subsetting is numbered left to right by grid location of adjacent rows within a plot.    
 
-nrowplot= # of adjacent rows in each plot (must be >1)
+nrowplot= # of adjacent rows in each plot (must be >1)  
 multirowind=T   
 
 **Executable:**  
@@ -127,7 +127,7 @@ multirowind=T
 
 If you have multi-row plots they can be combined by indicating:  
 
-nrowplot= # of adjacent rows in each plot (must be >1)
+nrowplot= # of adjacent rows in each plot (must be >1)  
 multirowind=F   
 
 Adjacent rows identified as the same Infile$Barcode within the infile will be combined to create a single polygon for each plot.
@@ -146,3 +146,13 @@ Adjacent rows identified as the same Infile$Barcode within the infile will be co
                   field="CS17-G2FE")
 
 ![Combine plot example](https://i.imgur.com/mOrezNn.jpg)
+
+# Output File
+### Package outputs are saved to the currend working directory  
+
+    # Find the current working directory
+    getwd()
+    # Set working directory example
+    setwd("C:\\Temp")
+
+
