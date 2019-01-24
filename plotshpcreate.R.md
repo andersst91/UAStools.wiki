@@ -156,11 +156,11 @@ Adjacent rows identified as the same Infile$Barcode within the infile will be co
     setwd("C:\\Temp")
 
 
-### 1. The plot shapefile (field_output.shp)  
-### 2. The buffer shapefile (field_output_buff.shp)  
-### 3. A PDF visualization of the non-oriented shapefile schmatic  (field_output_Square_plots.pdf)  
+### 1. The plot shapefile ("field"_"output".shp)  
+### 2. The buffer shapefile ("field"_"output"_buff.shp)  
+### 3. A PDF visualization of the non-oriented shapefile schmatic ("field"_"output"_Square_plots.pdf)  
 ![Suare-plots](https://i.imgur.com/66qhhr0.jpg)
-### 4. A PDF visualization of the oriented shapefile schmatic  (field_output_Rotated_plots.pdf)  
+### 4. A PDF visualization of the oriented shapefile schmatic ("field"_"output"_Rotated_plots.pdf)  
 ![rotated plots](https://i.imgur.com/7divHTE.jpg)
 
 
