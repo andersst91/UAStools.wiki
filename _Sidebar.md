@@ -5,6 +5,6 @@
 * * [Input Dimension](https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#ab-line)
 * * [Examples](https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#executing-plotshpcreate)
 * * * [Ex.1) Single Row Plots](https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#ex1-single-row-plots)
-* * * [Ex.2) Retaining Adjacent Rows in a Plot as Single Polygons(https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#ex2-retaining-adjacent-rows-in-a-plot-as-single-polygons)
+* * * [Ex.2) Retaining Adjacent Rows in a Plot as Single Polygons](https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#ex2-retaining-adjacent-rows-in-a-plot-as-single-polygons)
 * * * [Ex.3) Combining Multi-row Plots into a Single Polygon](https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#ex3-combining-multi-row-plots-into-a-single-polygon)
 * * [Outputs](https://github.com/andersst91/UAStools/wiki/plotshpcreate.R#output-files)
