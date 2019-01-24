@@ -1,4 +1,4 @@
-# For Argument Details See:
+# For Argument Details
 
     library("UAStools")
     ?plotshpcreate
