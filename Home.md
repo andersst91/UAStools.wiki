@@ -32,7 +32,11 @@ It is recommend have repeated Barcodes and Plot numbers if there are multi-row p
 ## AB Line: 
 * **Plotshpcreate was developed for UTM coordinates. Please convert to UTM before attempting to use plotshpcreate.**  
 * Plotshpcreate builds plot polygons based on the A point as a reference and utilized the plot locations in the rectangular grid (Range, Row) of the experimental design to calculate the appropriate geo-locations for the polygon corners.  
-* The location of the "A" is specific, and must lie at the bottom left corner of the first plot.  More specifically, within the middle of the preceding alley and in the middle of the inter row space to the left of of the first plot. 
+* The location of the "A" is specific, and must lie at the bottom left corner of the first plot.  More specifically, within the middle of the preceding alley and in the middle of the inter row space to the left of of the first plot (Figure 1).  
+* The B point is less specific, but should be place in the same inter-row space to accuractely capture the angle (i.e. deviation from South/North orientation) of the field (Figure 2).   
 
+### **Figure 1.** Example of proper coordinates of the A point.
 !["A" point example](https://i.imgur.com/2gW7ZVS.jpg)
 
+### **Figure 2.** Example of AB line.
+![AB line example](https://i.imgur.com/ARvm1uf.jpg)
