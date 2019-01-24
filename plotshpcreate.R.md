@@ -36,7 +36,7 @@ If nrowplots=1 results in an error below, the infile$Barcode are not unique acro
 ![ind_plots](https://i.imgur.com/vxtRVHV.jpg)
 
 
-## Ex.1) Retaining Adjacent Rows in a Plot as Single Polygons
+## Ex.2) Retaining Adjacent Rows in a Plot as Single Polygons
 
 If you have multi-row plots plotshpcreate can create individual .shp files for each row in a plot but subsetting barcodes. 
 Barcode subsetting is numbered left to right by grid location of adjacent rows within a plot.    
@@ -55,7 +55,7 @@ multirowind=T
 
 ![Multi-row-ind](https://i.imgur.com/0oepDS7.jpg)
 
-## Ex.1) Combining Multi-row Plots into a Single Polygon
+## Ex.3) Combining Multi-row Plots into a Single Polygon
 
 If you have multi-row plots they can be combined by indicating:  
 
