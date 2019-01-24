@@ -147,12 +147,18 @@ Adjacent rows identified as the same Infile$Barcode within the infile will be co
 
 ![Combine plot example](https://i.imgur.com/mOrezNn.jpg)
 
-# Output File
-### Package outputs are saved to the currend working directory  
+# Output Files
+### plotshpcreate outputs are saved to the current working directory  
 
     # Find the current working directory
     getwd()
     # Set working directory example
     setwd("C:\\Temp")
+
+### plotshpcreate outputs five file
+1. The plot shapefile (.shp)  
+2. The buffer shapefile(_buff.shp)
+3. A PDF visualization of the non-oriented shapefile schmatic (_Square_plots.pdf)
+4. A PDF visualization of the oriented shapefile schmatic (_Rotated_plots.pdf)
 
 
