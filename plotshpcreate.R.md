@@ -1,7 +1,7 @@
 # Important Infile Format
-Barcodes must be identical if trial consists of multirow plots.  
+Barcodes must be identical across adjacent rows in a plot if trial consists of multirow plots.  
 Adjacent rows within a plot can be combined in several ways (see example below).  
-If every observation of the infile has a unique barcode do not use nrowplot of multirowind arguements.
+If every observation of the infile has a unique barcode do not use nrowplot of multirowind arguments.
 
     > head(SampleInfile)  
        Loc Test Plot       Barcode                       Stock                Pedigree Entry Rep Range Row
@@ -10,20 +10,23 @@ If every observation of the infile has a unique barcode do not use nrowplot of m
 
 ## _**ALL EXAMPLES ASSUME DEFAULT FOR ALL ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
 
-## Single Row Plots
-If the trial consists of single row plots a polygon will be created for each observation even if the barcodes are not unique.
+## Ex.1) Single Row Plots
+If the trial consists of single row plots a polygon will be created for each observation but each barcode must be unique.
+For this example, the plot number in the barcode was replaced with Range_Row
 
 nrowplots=1 #DEFAULT
+ 
+    SampleInfile$Barcode<-paste(SampleInfile$Loc,"-",SampleInfile$Test,"-",SampleInfile$Range,"_",SampleInfile$Row,sep="")
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
                   infile=SampleInfile,
-                  outfile="Ind_Multirow_plots")
+                  outfile="Ind_plots")
 
-![Multi-row-ind](https://i.imgur.com/0oepDS7.jpg)
+![ind_plots](https://i.imgur.com/vxtRVHV.jpg)
 
 
-## Retaining Adjacent Rows in a Plot as Single Polygons
+## Ex.1) Retaining Adjacent Rows in a Plot as Single Polygons
 
 If you have multi-row plots plotshpcreate can create individual .shp files for each row in a plot but subsetting barcodes. 
 Barcode subseting is numbered left to right by grid location of adjacent rows within a plot.    
@@ -41,7 +44,7 @@ multirowind=T
 
 ![Multi-row-ind](https://i.imgur.com/0oepDS7.jpg)
 
-## Combining Multi-row Plots into a Single Polygon
+## Ex.1) Combining Multi-row Plots into a Single Polygon
 
 If you have multi-row plots they can be combined by indicating:  
 
