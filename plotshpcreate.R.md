@@ -42,4 +42,4 @@ Adacent rows identified as the same Infile$Barcode within the infile will be com
                   nrowplot=2,
                   multirowind=F)
 
-![Combine plot example](blob:https://imgur.com/6add4fcf-c37e-4cba-b453-759f9d8f2967)
+![Combine plot example](https://i.imgur.com/mOrezNn.jpg)
