@@ -14,7 +14,7 @@ Barcodes must be identical across adjacent rows in a plot if trial consists of m
 ## _**ALL EXAMPLES ASSUME DEFAULT FOR ALL ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
 
 ## Ex.1) Single Row Plots
-If the trial consists of single row plots a polygon will be created for each observation,if each barcode is unique per observation.  
+If the trial consists of single row plots a polygon will be created for each observation if each barcode is unique per observation.  
 
 If nrowplots=1 results in an error below, the infile$Barcode are not unique across observations.
 
@@ -39,11 +39,12 @@ If nrowplots=1 results in an error below, the infile$Barcode are not unique acro
 ## Ex.1) Retaining Adjacent Rows in a Plot as Single Polygons
 
 If you have multi-row plots plotshpcreate can create individual .shp files for each row in a plot but subsetting barcodes. 
-Barcode subseting is numbered left to right by grid location of adjacent rows within a plot.    
+Barcode subsetting is numbered left to right by grid location of adjacent rows within a plot.    
 
 nrowplot= # of adjacent rows in each plot (must be >1)
 multirowind=T   
 
+**Executable:**  
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
@@ -61,7 +62,9 @@ If you have multi-row plots they can be combined by indicating:
 nrowplot= # of adjacent rows in each plot (must be >1)
 multirowind=F   
 
-Adacent rows identified as the same Infile$Barcode within the infile will be combined to create a single polygon for each plot.
+Adjacent rows identified as the same Infile$Barcode within the infile will be combined to create a single polygon for each plot.
+
+**Executable:**  
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
                   B=c(746476.259,3382265.951), #Point B c(Easting_1.0,Northing_1.0)
