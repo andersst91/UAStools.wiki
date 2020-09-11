@@ -1,3 +1,7 @@
+# Full Tutorial
+[Tutorial Script](https://github.com/andersst91/UAStools--plotshpcreate-Tutorial/blob/master/R/plotshpcreate%20tutorial%20script.R "ALT TEXT")
+
+
 # For Argument Details
 
     library("UAStools")
@@ -16,7 +20,7 @@ The infile for plotshpcreate.R requires four columns (Additional columns are per
 *  [,9]  **Range**        The range [also called row] number of each plot in the experimental grid (numeric)
 *  [,10] **Row**          The row [also called column] number of each plot in the experimental grid (numeric)
 
-It is recommend have repeated Barcodes and Plot numbers if there are multi-row plots (mrowplot= >1) as the plotshpcreatre function accounts for this redundancy within the function.  
+It is recommended to have repeated Barcodes and Plot numbers if there are multi-row plots (mrowplot= >1) as the plotshpcreatre function accounts for this redundancy within the function.  
 
 
     > head(SampleInfile)  
@@ -32,7 +36,7 @@ It is recommend have repeated Barcodes and Plot numbers if there are multi-row p
 Barcodes must be unique across all observations if nrowplot=1. 
 * If every observation of the infile has a unique barcode use: nrowplot==1.  
 
-Barcodes must be identical across adjacent rows in a plot if trial consists of multi-row plots (see table below).  
+Barcodes must be identical across adjacent rows in a plot if the trial consists of multi-row plots (see table below).  
   
 
     > head(SampleInfile)  
@@ -44,8 +48,8 @@ Barcodes must be identical across adjacent rows in a plot if trial consists of m
 # AB Line: 
 * **Plotshpcreate was developed for UTM coordinates. Please convert to UTM before attempting to use plotshpcreate.**  
 * Plotshpcreate builds plot polygons based on the A point as a reference and utilized the plot locations in the rectangular grid (Range, Row) of the experimental design to calculate the appropriate geo-locations for the polygon corners.  
-* The location of "A" is specific, and must lie at the bottom left corner of the first plot.  More specifically, within the middle of the preceding alley and in the middle of the inter row space to the left of of the first plot (Figure 1).  
-* The B point is less specific but should be place in the same inter-row space to accuractely capture the angle (i.e. deviation from South/North orientation) of the field (Figure 2).   
+* The location of "A" is specific and must lie at the bottom left corner of the first plot.  More specifically, within the middle of the preceding alley and in the middle of the inter-row space to the left of the first plot (Figure 1).  
+* The B point is less specific but should be placed in the same inter-row space to accurately capture the angle (i.e. deviation from South/North orientation) of the field (Figure 2).   
 
 ### **Figure 1.** Example of proper coordinates of the A point.
 !["A" point example](https://i.imgur.com/2gW7ZVS.jpg)
@@ -54,16 +58,16 @@ Barcodes must be identical across adjacent rows in a plot if trial consists of m
 ![AB line example](https://i.imgur.com/ARvm1uf.jpg)  
 
 # Polygon Dimensions: 
-    rowspc	        Row (i.e. column) spacing of a single row. Default 2.5 feet in reference to 30 inch row spacing.  
+    rowspc	        Row (i.e. column) spacing of a single row. Default 2.5 feet in reference to 30-inch row spacing.  
 
     rowbuf	        Distance removed from both sides of rowspc to create a buffer zone between plots boundaries.
                         Default is 0.1 feet.  
 
-    rangespc        Range (i.e. row) spacing of a single row. This dimesnsion referes to the total plot length 
+    rangespc        Range (i.e. row) spacing of a single row. This dimension refers to the total plot length 
                     including half alley distance on either side of the plot. Default 25 feet. 
 
     rangebuf        Distance removed from both sides of rangespc to create a buffer zone between plots boundaries. 
-                    Default is 2 feet in reference to four foot allies. 
+                    Default is 2 feet in reference to four-foot allies. 
                     Note: If alleys are 4 feet rangebuf should be set to 2 feet to remove 2 ft from both ends of 
                           the polygon.  
 
@@ -74,9 +78,9 @@ Barcodes must be identical across adjacent rows in a plot if trial consists of m
 ### _**ALL EXAMPLES ASSUME DEFAULT FOR ARGUMENTS NOT SHOWN IN CODE EXAMPLE**_
 
 ## Ex.1) Single Row Plots
-If the trial consists of single row plots a polygon will be created for each observation if each barcode is unique per observation.  
+If the trial consists of single-row plots a polygon will be created for each observation if each barcode is unique per observation.  
 
-If nrowplots=1 results in an error below, the infile$Barcode are not unique across observations.
+If nrowplots=1 results in an error below, the infile$Barcode is not unique across observations.
 
     Error in validObject(res) :   
       invalid class “SpatialPolygons” object: non-unique Polygons ID slot values
@@ -87,7 +91,7 @@ If nrowplots=1 results in an error below, the infile$Barcode are not unique acro
     #For this example, the plot number in the barcode was replaced with Range_Row
     SampleInfile$Barcode<-paste(SampleInfile$Loc,"-",SampleInfile$Test,"-",SampleInfile$Range,"_",SampleInfile$Row,sep="")
 
-    ### Set working directory to where you want the files to be saved
+    ### Set the working directory to where you want the files to be saved
     setwd("C://Temp")
 
     plotshpcreate(A=c(746374.266,3382152.489), #Point A c(Easting_0.0,Northing_0.0)
@@ -110,7 +114,7 @@ multirowind=T
 
 **Executable:**  
 
-    ### Set working directory to where you want the files to be saved
+    ### Set the working directory to where you want the files to be saved
     setwd("C://Temp")
 
     plotshpcreate(A=c(746239.817,3382052.264), #Point A c(Easting_0.0,Northing_0.0)
@@ -134,7 +138,7 @@ Adjacent rows identified as the same Infile$Barcode within the infile will be co
 
 **Executable:**  
 
-    ### Set working directory to where you want the files to be saved
+    ### Set the `working directory to where you want the files to be saved
     setwd("C://Temp")
 
     plotshpcreate(A=c(746239.817,3382052.264), #Point A c(Easting_0.0,Northing_0.0)
